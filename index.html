@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Station League Table – Every UK motorway services, ranked</title>
+<meta name="description" content="Service Station League Table ranks 100 UK motorway service stations so you can pick the good stop and skip the disappointing one. Out now on iPhone. Android coming soon.">
+<meta name="apple-itunes-app" content="app-id=6803487136">
+<meta name="theme-color" content="#003896">
+<meta property="og:title" content="Service Station League Table">
+<meta property="og:description" content="Every UK motorway services, ranked. Out now on iPhone. Android coming soon.">
+<meta property="og:image" content="https://servicestationleaguetable.co.uk/img/icon-512.png">
+<meta property="og:url" content="https://servicestationleaguetable.co.uk/">
+<link rel="icon" href="img/icon-512.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#003896; --blue-deep:#002a70; --green:#00703c; --amber:#ffc33c;
+  --ink:#14192a; --muted:#56607a; --bg:#f4f6fb; --card:#ffffff; --line:#dfe4ef;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#e9edf6;--muted:#a3adc4;--bg:#0c1122;--card:#151c33;--line:#243052}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Overpass",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+
+/* Hero — styled like a motorway sign */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:10px;
+  background:repeating-linear-gradient(90deg,#fff 0 48px,transparent 48px 84px);opacity:.18}
+nav{display:flex;align-items:center;gap:12px;padding:18px 0}
+nav img{width:40px;height:40px;border-radius:10px}
+nav strong{font-weight:800;letter-spacing:.02em}
+nav .links{margin-left:auto;display:flex;gap:18px;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1;text-decoration:underline}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 72px}
+.sign{border:4px solid #fff;border-radius:14px;padding:26px 28px;max-width:560px}
+.sign .tag{display:inline-block;background:#fff;color:var(--blue);font-weight:900;border-radius:6px;padding:2px 10px;font-size:15px;letter-spacing:.06em}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.02;margin:16px 0 12px;font-weight:900;letter-spacing:-.01em}
+.lede{font-size:clamp(17px,2.2vw,20px);opacity:.92;margin:0}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.store{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;
+  border-radius:12px;padding:10px 20px 10px 16px;border:1px solid rgba(255,255,255,.35);min-height:60px;transition:transform .15s}
+.store:hover{transform:translateY(-2px)}
+.store svg{width:28px;height:28px;flex:none}
+.store small{display:block;font-size:12px;line-height:1.1;opacity:.85}
+.store span{display:block;font-size:21px;font-weight:600;line-height:1.15}
+.store.soon{background:transparent;border:2px dashed rgba(255,255,255,.6);cursor:default}
+.store.soon:hover{transform:none}
+.store.soon .pill{display:inline-block;background:var(--amber);color:#14192a;font-weight:800;font-size:11px;
+  border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:middle;letter-spacing:.04em}
+.phone{justify-self:center;width:auto;max-width:100%;max-height:min(600px,70vh);border-radius:28px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+
+/* Android banner */
+.android{background:var(--green);color:#fff}
+.android .wrap{display:flex;align-items:center;gap:16px;padding:18px 16px;flex-wrap:wrap}
+.android svg{width:34px;height:34px;flex:none}
+.android p{margin:0;font-weight:600}
+.android b{font-weight:900}
+
+/* Features */
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:0 0 10px;font-weight:900}
+.sub{color:var(--muted);margin:0 0 36px;max-width:620px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.f .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:8px;background:var(--blue);color:#fff;font-weight:900;margin-bottom:10px}
+.f h3{margin:0 0 6px;font-size:19px}
+.f p{margin:0;color:var(--muted);font-size:16px}
+
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.shots img{border-radius:18px;border:1px solid var(--line)}
+
+.premium{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.premium ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
+.premium .price{font-size:44px;font-weight:900;color:var(--blue);line-height:1}
+@media (prefers-color-scheme:dark){.premium .price{color:#8fb0ff}}
+.premium .price small{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-top:6px}
+
+.final{background:var(--blue);color:#fff;text-align:center}
+.final .ctas{justify-content:center}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+footer .right{margin-left:auto}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;padding:24px 0 56px}
+  .phone{max-height:520px}
+  .features{grid-template-columns:1fr 1fr}
+  .shots{grid-template-columns:1fr 1fr}
+  .premium{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  nav .links{display:none}
+  .sign{padding:20px}
+  .features{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .store{flex:1 1 100%}
+  footer .right{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <img src="icon.png" alt="">
+      <strong>Service Station League Table</strong>
+      <div class="links"><a href="#features">Features</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
+    </nav>
+    <div class="hero-grid">
+      <div class="sign">
+        <span class="tag">M1 · M6 · M25 · A1(M)</span>
+        <h1>Every UK motorway services, ranked.</h1>
+        <p class="lede">100 service stations, one league table. Pick the good stop and skip the disappointing one.</p>
+        <div class="ctas">
+          <a class="store" href="https://apps.apple.com/gb/app/service-station-league-table/id6803487136" aria-label="Download on the App Store">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.35 1.92-3.48 2.01-3.54-1.1-1.6-2.8-1.82-3.4-1.85-1.45-.15-2.83.85-3.56.85-.74 0-1.87-.83-3.07-.81-1.58.02-3.04.92-3.85 2.33-1.64 2.85-.42 7.06 1.18 9.37.78 1.13 1.71 2.4 2.93 2.36 1.18-.05 1.62-.76 3.04-.76s1.82.76 3.06.74c1.27-.02 2.07-1.15 2.84-2.29.9-1.31 1.27-2.58 1.29-2.65-.03-.01-2.47-.95-2.47-3.75zM14.03 5.7c.65-.79 1.09-1.88.97-2.97-.94.04-2.07.63-2.74 1.41-.6.69-1.13 1.81-.99 2.88 1.04.08 2.11-.53 2.76-1.32z"/></svg>
+            <div><small>Download on the</small><span>App Store</span></div>
+          </a>
+          <div class="store soon" aria-label="Android app coming soon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22A11.4 11.4 0 0012 8.2c-1.77 0-3.43.34-4.92.94L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+            <div><small>Android <span class="pill">COMING SOON</span></small><span>Google Play</span></div>
+          </div>
+        </div>
+      </div>
+      <img class="phone" src="img/screen-01.jpg" alt="The app's Home screen showing the top-rated motorway services" width="600" height="1304">
+    </div>
+  </div>
+</header>
+
+<div class="android">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22A11.4 11.4 0 0012 8.2c-1.77 0-3.43.34-4.92.94L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+    <p><b>Android app coming soon.</b> On Android? The Google Play version is on its way — check back here for the link.</p>
+  </div>
+</div>
+
+<main>
+  <section id="features">
+    <div class="wrap">
+      <h2>Know before you pull in</h2>
+      <p class="sub">Not all motorway services are equal. Every station is scored on its food and facilities, its operator and its location.</p>
+      <div class="features">
+        <div class="f"><div class="n">1</div><h3>The league table</h3><p>Browse the full table, filter by motorway, or search for a station by name.</p></div>
+        <div class="f"><div class="n">2</div><h3>What's on site</h3><p>Coffee, fast food, sit-down dining, hotels, play areas — and how far the toilets are from the car park.</p></div>
+        <div class="f"><div class="n">3</div><h3>EV charging</h3><p>Which stations have chargers, how many bays, top charging speed and likely busy periods.</p></div>
+        <div class="f"><div class="n">4</div><h3>The map</h3><p>See the top-ranked stations on a map of the UK, with a drive time from where you are.</p></div>
+        <div class="f"><div class="n">5</div><h3>Widgets &amp; CarPlay</h3><p>Your nearest services and its league position, right on your Home Screen.</p></div>
+        <div class="f"><div class="n">6</div><h3>User scores</h3><p>Rate stations yourself and see what other drivers really think.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="shots">
+        <img src="img/screen-01.jpg" alt="Every UK motorway services, ranked" loading="lazy" width="600" height="1304">
+        <img src="img/screen-02.jpg" alt="Find the best stop on your route" loading="lazy" width="600" height="1304">
+        <img src="img/screen-03.jpg" alt="See what's there before you pull in" loading="lazy" width="600" height="1304">
+        <img src="img/screen-06.jpg" alt="Service Station or Cheese? quiz game" loading="lazy" width="600" height="1304">
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="premium">
+        <div>
+          <h2>Disagree with the rankings?</h2>
+          <p class="sub" style="margin:0">Unlock Premium and set your own criteria.</p>
+          <ul>
+            <li><strong>Pick Your Top 5</strong> — get your own personal Top 10</li>
+            <li><strong>Custom Rankings</strong> — build and save lists with weight sliders</li>
+            <li><strong>EV Route Planner</strong> — charging stops added automatically</li>
+            <li><strong>Service Station or Cheese?</strong> — the in-car quiz game</li>
+          </ul>
+        </div>
+        <div class="price">£1.99<small>One-off. No subscription.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Settle the debate on your next journey.</h2>
+      <p class="lede" style="margin:0 auto">Out now on iPhone. Android coming soon.</p>
+      <div class="ctas">
+        <a class="store" href="https://apps.apple.com/gb/app/service-station-league-table/id6803487136" aria-label="Download on the App Store">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.35 1.92-3.48 2.01-3.54-1.1-1.6-2.8-1.82-3.4-1.85-1.45-.15-2.83.85-3.56.85-.74 0-1.87-.83-3.07-.81-1.58.02-3.04.92-3.85 2.33-1.64 2.85-.42 7.06 1.18 9.37.78 1.13 1.71 2.4 2.93 2.36 1.18-.05 1.62-.76 3.04-.76s1.82.76 3.06.74c1.27-.02 2.07-1.15 2.84-2.29.9-1.31 1.27-2.58 1.29-2.65-.03-.01-2.47-.95-2.47-3.75zM14.03 5.7c.65-.79 1.09-1.88.97-2.97-.94.04-2.07.63-2.74 1.41-.6.69-1.13 1.81-.99 2.88 1.04.08 2.11-.53 2.76-1.32z"/></svg>
+          <div><small>Download on the</small><span>App Store</span></div>
+        </a>
+        <div class="store soon" aria-label="Android app coming soon">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22A11.4 11.4 0 0012 8.2c-1.77 0-3.43.34-4.92.94L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
+          <div><small>Android <span class="pill">COMING SOON</span></small><span>Google Play</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <span class="right">© 2026 Service Station League Table. Apple, the Apple logo and App Store are trademarks of Apple Inc.</span>
+  </div>
+</footer>
+
+</body>
+</html>
