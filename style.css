@@ -1,8 +1,36 @@
-:root{--blue:#003896;--ink:#1a1f2b;--muted:#5a6375;--bg:#ffffff;--card:#f3f6fc}
-@media (prefers-color-scheme:dark){:root{--ink:#e8ecf4;--muted:#a3adc2;--bg:#0f1420;--card:#18203a;--blue:#7fa6ff}}
+:root{--blue:#003896;--ink:#1a1f2b;--muted:#5a6375;--bg:#ffffff;--card:#f3f6fc;--line:#dfe4ef;--amber:#ffc33c}
+@media (prefers-color-scheme:dark){:root{--ink:#e8ecf4;--muted:#a3adc2;--bg:#0f1420;--card:#18203a;--blue:#7fa6ff;--line:#26304d}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-header{background:#003896;color:#fff;padding:28px 16px}header .w{max-width:760px;margin:0 auto;display:flex;gap:14px;align-items:center}
-header img{width:56px;height:56px;border-radius:13px}header h1{margin:0;font-size:22px}header p{margin:2px 0 0;opacity:.85;font-size:15px}
-main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h2{color:var(--blue);font-size:20px;margin-top:32px}
+header{background:#003896;color:#fff;padding:28px 16px 0}header .w{max-width:860px;margin:0 auto;display:flex;gap:14px;align-items:center}
+header img{width:56px;height:56px;border-radius:13px;display:block}header h1,header .brand{margin:0;font-size:22px;font-weight:700}header p{margin:2px 0 0;opacity:.85;font-size:15px}
+header a{color:#fff;text-decoration:none}
+header > .w:first-child{padding-bottom:22px}
+.sitenav{display:flex;gap:4px 20px;flex-wrap:wrap;padding:10px 0 12px;border-top:1px solid rgba(255,255,255,.2);font-size:15px}
+.sitenav a{opacity:.85}.sitenav a:hover{opacity:1;text-decoration:underline}
+main{max-width:860px;margin:0 auto;padding:24px 16px 48px}h2{color:var(--blue);font-size:22px;margin-top:36px}
+main h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:8px 0 12px}
+h3{font-size:19px;margin:28px 0 6px}
+.lede{font-size:19px;color:var(--muted)}
 .card{background:var(--card);border-radius:12px;padding:16px 18px;margin:16px 0}.muted{color:var(--muted);font-size:15px}a{color:var(--blue)}
-footer{max-width:760px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:14px}
+.sm{font-size:13px;line-height:1.35}
+footer{max-width:860px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:14px}
+.crumbs{font-size:14px;color:var(--muted);margin:0}
+.rankbox{display:flex;gap:16px;align-items:center;background:var(--card);border-left:6px solid #003896;border-radius:12px;padding:14px 18px;margin:16px 0}
+.rankbox .big{font-size:40px;font-weight:800;color:var(--blue);line-height:1}
+table{border-collapse:collapse;width:100%}
+.facts th,.facts td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.facts th{width:40%;font-weight:600;color:var(--muted)}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px}
+.league th,.league td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.league thead th{background:#003896;color:#fff;font-size:14px;position:sticky;top:0}
+.league .rk{font-weight:800;color:var(--blue);white-space:nowrap}.league .sc{font-weight:800;text-align:right}
+.league tbody tr:nth-child(-n+10) .rk{color:#b07800}
+@media (prefers-color-scheme:dark){.league tbody tr:nth-child(-n+10) .rk{color:var(--amber)}}
+.top li{margin:4px 0}.peers{padding-left:20px}.peers li{margin:4px 0}
+.mwnav{display:flex;flex-wrap:wrap;gap:8px}
+.mwnav a{display:inline-block;background:#003896;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border-radius:6px;padding:2px 9px}
+.cta{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);border-radius:14px;padding:18px;margin-top:40px}
+.store{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border-radius:10px;padding:8px 16px 8px 12px}
+.store svg{width:24px;height:24px}.store small{display:block;font-size:11px;line-height:1.1;opacity:.85}.store span{font-size:18px;font-weight:600;line-height:1.15}
+.show-sm{display:none}
+@media (max-width:560px){.hide-sm{display:none}.show-sm{display:block}.league th,.league td{padding:8px 6px;font-size:15px;overflow-wrap:anywhere}.facts th{width:45%}}

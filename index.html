@@ -11,7 +11,13 @@
 <meta property="og:description" content="Every UK motorway services, ranked. Out now on iPhone. Android coming soon.">
 <meta property="og:image" content="https://servicestationleaguetable.co.uk/img/icon-512.png">
 <meta property="og:url" content="https://servicestationleaguetable.co.uk/">
+<link rel="canonical" href="https://servicestationleaguetable.co.uk/">
 <link rel="icon" href="img/icon-512.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://servicestationleaguetable.co.uk/#website","name":"Service Station League Table","url":"https://servicestationleaguetable.co.uk/","inLanguage":"en-GB","publisher":{"@id":"https://servicestationleaguetable.co.uk/#org"}},
+{"@type":"Organization","@id":"https://servicestationleaguetable.co.uk/#org","name":"Service Station League Table","url":"https://servicestationleaguetable.co.uk/","logo":"https://servicestationleaguetable.co.uk/img/icon-512.png","founder":{"@type":"Person","name":"Andy Levis"},"sameAs":["https://apps.apple.com/gb/app/service-station-league-table/id6803487136"]},
+{"@type":"MobileApplication","name":"Service Station League Table","operatingSystem":"iOS","applicationCategory":"TravelApplication","description":"Ranks every UK motorway service station on food and facilities, operator and location. Station facilities, EV charging, drive times, maps, widgets and CarPlay. Android coming soon.","url":"https://servicestationleaguetable.co.uk/","installUrl":"https://apps.apple.com/gb/app/service-station-league-table/id6803487136","image":"https://servicestationleaguetable.co.uk/img/icon-512.png","author":{"@id":"https://servicestationleaguetable.co.uk/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}
+]}</script>
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,6 +93,16 @@ h2{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:0 0 10px;font-weight:90
 @media (prefers-color-scheme:dark){.premium .price{color:#8fb0ff}}
 .premium .price small{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-top:6px}
 
+.top5{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.top5 li{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.top5 .r{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:8px;background:var(--blue);color:#fff;font-weight:900}
+.top5 a{font-weight:800;text-decoration:none}.top5 a:hover{text-decoration:underline}
+.top5 .m{color:var(--muted);font-size:15px}.top5 .p{margin-left:auto;font-weight:900;white-space:nowrap}
+a.more{font-weight:700;color:var(--blue)}
+@media (prefers-color-scheme:dark){a.more,.top5 a{color:#8fb0ff}}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
+.faq summary{font-weight:800;cursor:pointer}.faq p{margin:8px 0 0;color:var(--muted)}
+.faq a{color:inherit}
 .final{background:var(--blue);color:#fff;text-align:center}
 .final .ctas{justify-content:center}
 footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
@@ -117,7 +133,7 @@ footer .right{margin-left:auto}
     <nav>
       <img src="icon.png" alt="">
       <strong>Service Station League Table</strong>
-      <div class="links"><a href="#features">Features</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
+      <div class="links"><a href="league-table.html">League table</a><a href="#features">Features</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
     </nav>
     <div class="hero-grid">
       <div class="sign">
@@ -163,6 +179,14 @@ footer .right{margin-left:auto}
     </div>
   </section>
 
+  <section style="padding-top:0" id="top5">
+    <div class="wrap">
+      <h2>This month's top 5 motorway services</h2>
+      <!--TOP5-START--><ol class="top5"><li><span class="r">1</span><span><a href="stations/leeds-skelton-lake-services.html">Leeds Skelton Lake</a><br><span class="m">M1 · J45 · West Yorkshire</span></span><span class="p">132 pts</span></li><li><span class="r">2</span><span><a href="stations/beaconsfield-services.html">Beaconsfield</a><br><span class="m">M40 · J2 · Buckinghamshire</span></span><span class="p">124 pts</span></li><li><span class="r">3</span><span><a href="stations/cobham-services.html">Cobham</a><br><span class="m">M25 · J9/10 · Surrey</span></span><span class="p">122 pts</span></li><li><span class="r">4</span><span><a href="stations/south-mimms-services.html">South Mimms</a><br><span class="m">M25/A1(M) · J23 · Hertfordshire</span></span><span class="p">118 pts</span></li><li><span class="r">=5</span><span><a href="stations/fleet-services.html">Fleet</a><br><span class="m">M3 · J4A/5 · Hampshire</span></span><span class="p">115 pts</span></li></ol><p class="m" style="margin-top:10px">Updated 2 December 2026.</p><!--TOP5-END-->
+      <p style="margin-top:18px"><a class="more" href="league-table.html">See all UK motorway services ranked, and the best on every motorway →</a></p>
+    </div>
+  </section>
+
   <section style="padding-top:0">
     <div class="wrap">
       <div class="shots">
@@ -188,6 +212,19 @@ footer .right{margin-left:auto}
           </ul>
         </div>
         <div class="price">£1.99<small>One-off. No subscription.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <div class="faq">
+        <details><summary>What is Service Station League Table?</summary><p>An independent ranking of every UK motorway service station in England, Scotland and Wales, plus an iPhone app that shows what's at each one, how far away it is and where to charge an EV. An Android app is coming soon.</p></details>
+        <details><summary>What are the best motorway services in the UK?</summary><p>The current top five are listed above, and the <a href="league-table.html">full league table</a> ranks all of them, with the best services on each motorway.</p></details>
+        <details><summary>How are the services scored?</summary><p>Each station is scored on its food and facilities (including how far the toilets are from the car park, EV charging, hotels and play areas), its operator and brands, and its location. The <a href="league-table.html#methodology">scoring method</a> is published in full.</p></details>
+        <details><summary>Is the app free?</summary><p>Yes. The league table, station details, map and widgets are free. Premium is a one-off £1.99 purchase, with no subscription, that adds your own Top 5, custom rankings, an EV route planner and the Service Station or Cheese? quiz.</p></details>
+        <details><summary>Is there an Android app?</summary><p>Not yet. The Android version is coming soon; the iPhone app is available now on the App Store.</p></details>
       </div>
     </div>
   </section>

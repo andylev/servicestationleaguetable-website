@@ -1,0 +1,156 @@
+# Service Station League Table
+
+> Independent UK ranking of all 100 motorway service stations in England, Scotland and Wales, scored on food and facilities, operator and location. Also an iPhone app (Android coming soon) with drive times, EV charging details, maps, widgets and CarPlay. Last updated 2 December 2026.
+
+## Key pages
+- [Full league table](https://servicestationleaguetable.co.uk/league-table.html): all 100 services ranked, best by motorway, and the scoring method
+- [How the scores work](https://servicestationleaguetable.co.uk/league-table.html#methodology)
+- [iPhone app on the App Store](https://apps.apple.com/gb/app/service-station-league-table/id6803487136)
+- [Home](https://servicestationleaguetable.co.uk/)
+
+## Top 10 UK motorway services (December 2026)
+- 1. Leeds Skelton Lake (M1 J45): 132 points
+- 2. Beaconsfield (M40 J2): 124 points
+- 3. Cobham (M25 J9/10): 122 points
+- 4. South Mimms (M25/A1(M) J23): 118 points
+- =5. Fleet (M3 J4A/5): 115 points
+- =5. Oxford (M40 J8A): 115 points
+- 7. Tebay (M6 J38/39): 105 points
+- 8. Newport Pagnell (M1 J14/15): 100 points
+- =9. Leicester Forest East (M1 J21/21A): 97 points
+- =9. Woodall (M1 J30/31): 97 points
+
+## Best services on each motorway
+- M1: Leeds Skelton Lake (J45) — https://servicestationleaguetable.co.uk/stations/leeds-skelton-lake-services.html
+- M2: Medway (J4/5) — https://servicestationleaguetable.co.uk/stations/medway-services.html
+- M3: Fleet (J4A/5) — https://servicestationleaguetable.co.uk/stations/fleet-services.html
+- M4: Membury (J14/15) — https://servicestationleaguetable.co.uk/stations/membury-services.html
+- M5: Gloucester (J11A/12) — https://servicestationleaguetable.co.uk/stations/gloucester-services.html
+- M6: Tebay (J38/39) — https://servicestationleaguetable.co.uk/stations/tebay-services.html
+- M6 Toll: Norton Canes (T6/T7) — https://servicestationleaguetable.co.uk/stations/norton-canes-services.html
+- M8: Harthill (Heart of Scotland) (J4/5) — https://servicestationleaguetable.co.uk/stations/harthill-heart-of-scotland-services.html
+- M9: Stirling (J9) — https://servicestationleaguetable.co.uk/stations/stirling-services.html
+- M11: Birchanger Green (J8) — https://servicestationleaguetable.co.uk/stations/birchanger-green-services.html
+- M18: Doncaster North (J5) — https://servicestationleaguetable.co.uk/stations/doncaster-north-services.html
+- M20: Maidstone (J8) — https://servicestationleaguetable.co.uk/stations/maidstone-services.html
+- M23: Pease Pottage (J11) — https://servicestationleaguetable.co.uk/stations/pease-pottage-services.html
+- M25: Cobham (J9/10) — https://servicestationleaguetable.co.uk/stations/cobham-services.html
+- M27: Rownhams (J3/4) — https://servicestationleaguetable.co.uk/stations/rownhams-services.html
+- M40: Beaconsfield (J2) — https://servicestationleaguetable.co.uk/stations/beaconsfield-services.html
+- M42: Hopwood Park (J2) — https://servicestationleaguetable.co.uk/stations/hopwood-park-services.html
+- M48: Severn View (J1) — https://servicestationleaguetable.co.uk/stations/severn-view-services.html
+- M54: Telford (J4) — https://servicestationleaguetable.co.uk/stations/telford-services.html
+- M56: Chester (J14) — https://servicestationleaguetable.co.uk/stations/chester-services.html
+- M61: Rivington (J6/8) — https://servicestationleaguetable.co.uk/stations/rivington-services.html
+- M62: Hartshead Moor (J25/26) — https://servicestationleaguetable.co.uk/stations/hartshead-moor-services.html
+- M65: Blackburn with Darwen (J4) — https://servicestationleaguetable.co.uk/stations/blackburn-with-darwen-services.html
+- M74: Cairn Lodge (J11/12) — https://servicestationleaguetable.co.uk/stations/cairn-lodge-services.html
+- M80: Old Inns (J6) — https://servicestationleaguetable.co.uk/stations/old-inns-services.html
+- M90: Kinross (J6) — https://servicestationleaguetable.co.uk/stations/kinross-services.html
+- M180: Doncaster North (J5) — https://servicestationleaguetable.co.uk/stations/doncaster-north-services.html
+- A1: Scotch Corner (J53) — https://servicestationleaguetable.co.uk/stations/scotch-corner-services.html
+- A1(M): South Mimms (J23) — https://servicestationleaguetable.co.uk/stations/south-mimms-services.html
+- A66: Scotch Corner (J53) — https://servicestationleaguetable.co.uk/stations/scotch-corner-services.html
+- A74(M): Annandale Water (J16) — https://servicestationleaguetable.co.uk/stations/annandale-water-services.html
+
+## Station pages
+- [Leeds Skelton Lake services](https://servicestationleaguetable.co.uk/stations/leeds-skelton-lake-services.html): M1 J45, ranked 1 of 100
+- [Beaconsfield services](https://servicestationleaguetable.co.uk/stations/beaconsfield-services.html): M40 J2, ranked 2 of 100
+- [Cobham services](https://servicestationleaguetable.co.uk/stations/cobham-services.html): M25 J9/10, ranked 3 of 100
+- [South Mimms services](https://servicestationleaguetable.co.uk/stations/south-mimms-services.html): M25/A1(M) J23, ranked 4 of 100
+- [Fleet services](https://servicestationleaguetable.co.uk/stations/fleet-services.html): M3 J4A/5, ranked =5 of 100
+- [Oxford services](https://servicestationleaguetable.co.uk/stations/oxford-services.html): M40 J8A, ranked =5 of 100
+- [Tebay services](https://servicestationleaguetable.co.uk/stations/tebay-services.html): M6 J38/39, ranked 7 of 100
+- [Newport Pagnell services](https://servicestationleaguetable.co.uk/stations/newport-pagnell-services.html): M1 J14/15, ranked 8 of 100
+- [Leicester Forest East services](https://servicestationleaguetable.co.uk/stations/leicester-forest-east-services.html): M1 J21/21A, ranked =9 of 100
+- [Woodall services](https://servicestationleaguetable.co.uk/stations/woodall-services.html): M1 J30/31, ranked =9 of 100
+- [Membury services](https://servicestationleaguetable.co.uk/stations/membury-services.html): M4 J14/15, ranked =9 of 100
+- [Corley services](https://servicestationleaguetable.co.uk/stations/corley-services.html): M6 J3/3A, ranked =9 of 100
+- [Keele services](https://servicestationleaguetable.co.uk/stations/keele-services.html): M6 J15/16, ranked =9 of 100
+- [Charnock Richard services](https://servicestationleaguetable.co.uk/stations/charnock-richard-services.html): M6 J27/28, ranked =9 of 100
+- [Gloucester services](https://servicestationleaguetable.co.uk/stations/gloucester-services.html): M5 J11A/12, ranked 15 of 100
+- [Rotherham services](https://servicestationleaguetable.co.uk/stations/rotherham-services.html): M1 J33, ranked =16 of 100
+- [Michaelwood services](https://servicestationleaguetable.co.uk/stations/michaelwood-services.html): M5 J13/14, ranked =16 of 100
+- [Gordano services](https://servicestationleaguetable.co.uk/stations/gordano-services.html): M5 J19, ranked =16 of 100
+- [Hopwood Park services](https://servicestationleaguetable.co.uk/stations/hopwood-park-services.html): M42 J2, ranked =16 of 100
+- [London Gateway services](https://servicestationleaguetable.co.uk/stations/london-gateway-services.html): M1 J2, ranked =20 of 100
+- [Reading services](https://servicestationleaguetable.co.uk/stations/reading-services.html): M4 J11/12, ranked =20 of 100
+- [Sedgemoor North services](https://servicestationleaguetable.co.uk/stations/sedgemoor-north-services.html): M5 J21/22, ranked =20 of 100
+- [Sarn Park services](https://servicestationleaguetable.co.uk/stations/sarn-park-services.html): M4 J36, ranked =23 of 100
+- [Birchanger Green services](https://servicestationleaguetable.co.uk/stations/birchanger-green-services.html): M11 J8, ranked =23 of 100
+- [Hartshead Moor services](https://servicestationleaguetable.co.uk/stations/hartshead-moor-services.html): M62 J25/26, ranked =23 of 100
+- [Cairn Lodge services](https://servicestationleaguetable.co.uk/stations/cairn-lodge-services.html): M74 J11/12, ranked =26 of 100
+- [Wetherby services](https://servicestationleaguetable.co.uk/stations/wetherby-services.html): A1(M) J46, ranked =26 of 100
+- [Hilton Park services](https://servicestationleaguetable.co.uk/stations/hilton-park-services.html): M6 J10A/11, ranked =28 of 100
+- [Telford services](https://servicestationleaguetable.co.uk/stations/telford-services.html): M54 J4, ranked =28 of 100
+- [Stirling services](https://servicestationleaguetable.co.uk/stations/stirling-services.html): M9 J9, ranked =30 of 100
+- [Baldock services](https://servicestationleaguetable.co.uk/stations/baldock-services.html): A1(M) J10, ranked =30 of 100
+- [Trowell services](https://servicestationleaguetable.co.uk/stations/trowell-services.html): M1 J25/26, ranked 32 of 100
+- [Rugby services](https://servicestationleaguetable.co.uk/stations/rugby-services.html): M6 J1, ranked =33 of 100
+- [Thurrock services](https://servicestationleaguetable.co.uk/stations/thurrock-services.html): M25 J31, ranked =33 of 100
+- [Cherwell Valley services](https://servicestationleaguetable.co.uk/stations/cherwell-valley-services.html): M40 J10, ranked =33 of 100
+- [Abington services](https://servicestationleaguetable.co.uk/stations/abington-services.html): M74 J13, ranked 36 of 100
+- [Winchester services](https://servicestationleaguetable.co.uk/stations/winchester-services.html): M3 J8/9, ranked =37 of 100
+- [Killington Lake services](https://servicestationleaguetable.co.uk/stations/killington-lake-services.html): M6 J36/37, ranked =37 of 100
+- [Annandale Water services](https://servicestationleaguetable.co.uk/stations/annandale-water-services.html): A74(M) J16, ranked =37 of 100
+- [Cardiff Gate services](https://servicestationleaguetable.co.uk/stations/cardiff-gate-services.html): M4 J30, ranked =40 of 100
+- [Warwick services](https://servicestationleaguetable.co.uk/stations/warwick-services.html): M40 J12/13, ranked =40 of 100
+- [Toddington services](https://servicestationleaguetable.co.uk/stations/toddington-services.html): M1 J11/12, ranked =42 of 100
+- [Leigh Delamere services](https://servicestationleaguetable.co.uk/stations/leigh-delamere-services.html): M4 J17/18, ranked =42 of 100
+- [Strensham services](https://servicestationleaguetable.co.uk/stations/strensham-services.html): M5 J7/8, ranked =42 of 100
+- [Knutsford services](https://servicestationleaguetable.co.uk/stations/knutsford-services.html): M6 J18/19, ranked =42 of 100
+- [Blackburn with Darwen services](https://servicestationleaguetable.co.uk/stations/blackburn-with-darwen-services.html): M65 J4, ranked 46 of 100
+- [Chieveley services](https://servicestationleaguetable.co.uk/stations/chieveley-services.html): M4 J13, ranked =47 of 100
+- [Swansea West (Moto Swansea) services](https://servicestationleaguetable.co.uk/stations/swansea-west-moto-swansea-services.html): M4 J47, ranked =47 of 100
+- [Southwaite services](https://servicestationleaguetable.co.uk/stations/southwaite-services.html): M6 J41/42, ranked =47 of 100
+- [Peterborough (Norman Cross) services](https://servicestationleaguetable.co.uk/stations/peterborough-norman-cross-services.html): A1(M) J17, ranked =47 of 100
+- [Taunton Deane services](https://servicestationleaguetable.co.uk/stations/taunton-deane-services.html): M5 J25/26, ranked 51 of 100
+- [Rivington services](https://servicestationleaguetable.co.uk/stations/rivington-services.html): M61 J6/8, ranked 52 of 100
+- [Donington Park services](https://servicestationleaguetable.co.uk/stations/donington-park-services.html): M1 J23A, ranked =53 of 100
+- [Tibshelf services](https://servicestationleaguetable.co.uk/stations/tibshelf-services.html): M1 J28/29, ranked =53 of 100
+- [Woolley Edge services](https://servicestationleaguetable.co.uk/stations/woolley-edge-services.html): M1 J38/39, ranked =53 of 100
+- [Cardiff West services](https://servicestationleaguetable.co.uk/stations/cardiff-west-services.html): M4 J33, ranked =53 of 100
+- [Frankley services](https://servicestationleaguetable.co.uk/stations/frankley-services.html): M5 J3/4, ranked =53 of 100
+- [Exeter services](https://servicestationleaguetable.co.uk/stations/exeter-services.html): M5 J30, ranked =53 of 100
+- [Stafford North services](https://servicestationleaguetable.co.uk/stations/stafford-north-services.html): M6 J14/15, ranked =53 of 100
+- [Lancaster (Forton) services](https://servicestationleaguetable.co.uk/stations/lancaster-forton-services.html): M6 J32/33, ranked =53 of 100
+- [Birch services](https://servicestationleaguetable.co.uk/stations/birch-services.html): M62 J18/19, ranked =53 of 100
+- [Doncaster North services](https://servicestationleaguetable.co.uk/stations/doncaster-north-services.html): M18/M180 J5, ranked =62 of 100
+- [Pease Pottage services](https://servicestationleaguetable.co.uk/stations/pease-pottage-services.html): M23 J11, ranked =62 of 100
+- [Tamworth services](https://servicestationleaguetable.co.uk/stations/tamworth-services.html): M42 J10, ranked =62 of 100
+- [Burtonwood services](https://servicestationleaguetable.co.uk/stations/burtonwood-services.html): M62 J8, ranked =62 of 100
+- [Gretna Green services](https://servicestationleaguetable.co.uk/stations/gretna-green-services.html): A74(M) J21 NB, ranked =62 of 100
+- [Kinross services](https://servicestationleaguetable.co.uk/stations/kinross-services.html): M90 J6, ranked =62 of 100
+- [Durham services](https://servicestationleaguetable.co.uk/stations/durham-services.html): A1(M) J61, ranked =62 of 100
+- [Northampton services](https://servicestationleaguetable.co.uk/stations/northampton-services.html): M1 J15A/16, ranked =69 of 100
+- [Watford Gap services](https://servicestationleaguetable.co.uk/stations/watford-gap-services.html): M1 J17/18, ranked =69 of 100
+- [Clacket Lane services](https://servicestationleaguetable.co.uk/stations/clacket-lane-services.html): M25 J5/6, ranked =69 of 100
+- [Medway services](https://servicestationleaguetable.co.uk/stations/medway-services.html): M2 J4/5, ranked =72 of 100
+- [Heston services](https://servicestationleaguetable.co.uk/stations/heston-services.html): M4 J2/3, ranked =72 of 100
+- [Magor services](https://servicestationleaguetable.co.uk/stations/magor-services.html): M4 J23A, ranked =72 of 100
+- [Sedgemoor South services](https://servicestationleaguetable.co.uk/stations/sedgemoor-south-services.html): M5 J21/22, ranked =72 of 100
+- [Bridgwater services](https://servicestationleaguetable.co.uk/stations/bridgwater-services.html): M5 J24, ranked =72 of 100
+- [Cullompton services](https://servicestationleaguetable.co.uk/stations/cullompton-services.html): M5 J28, ranked =72 of 100
+- [Burton-in-Kendal services](https://servicestationleaguetable.co.uk/stations/burton-in-kendal-services.html): M6 J35/36, ranked =72 of 100
+- [Todhills services](https://servicestationleaguetable.co.uk/stations/todhills-services.html): M6 J44/45, ranked =72 of 100
+- [Norton Canes services](https://servicestationleaguetable.co.uk/stations/norton-canes-services.html): M6 Toll T6/T7, ranked =72 of 100
+- [Ferrybridge services](https://servicestationleaguetable.co.uk/stations/ferrybridge-services.html): M62/A1(M) J33, ranked =72 of 100
+- [Scotch Corner services](https://servicestationleaguetable.co.uk/stations/scotch-corner-services.html): A1/A66 J53, ranked =72 of 100
+- [Washington services](https://servicestationleaguetable.co.uk/stations/washington-services.html): A1(M) J64, ranked =72 of 100
+- [Grantham North services](https://servicestationleaguetable.co.uk/stations/grantham-north-services.html): A1 Colsterworth, ranked =72 of 100
+- [Pont Abraham services](https://servicestationleaguetable.co.uk/stations/pont-abraham-services.html): M4 J49, ranked =85 of 100
+- [Stafford South services](https://servicestationleaguetable.co.uk/stations/stafford-south-services.html): M6 J14/15, ranked =85 of 100
+- [Sandbach services](https://servicestationleaguetable.co.uk/stations/sandbach-services.html): M6 J16/17, ranked =85 of 100
+- [Maidstone services](https://servicestationleaguetable.co.uk/stations/maidstone-services.html): M20 J8, ranked =85 of 100
+- [Rownhams services](https://servicestationleaguetable.co.uk/stations/rownhams-services.html): M27 J3/4, ranked =85 of 100
+- [Chester services](https://servicestationleaguetable.co.uk/stations/chester-services.html): M56 J14, ranked =85 of 100
+- [Leeming Bar services](https://servicestationleaguetable.co.uk/stations/leeming-bar-services.html): A1(M) J51, ranked =85 of 100
+- [Severn View services](https://servicestationleaguetable.co.uk/stations/severn-view-services.html): M48 J1, ranked =92 of 100
+- [Folkestone (Stop 24) services](https://servicestationleaguetable.co.uk/stations/folkestone-stop-24-services.html): M20 J11, ranked =92 of 100
+- [Gretna (Moto) services](https://servicestationleaguetable.co.uk/stations/gretna-moto-services.html): A74(M) J21 SB, ranked =92 of 100
+- [Old Inns services](https://servicestationleaguetable.co.uk/stations/old-inns-services.html): M80 J6, ranked =92 of 100
+- [Sawtry services](https://servicestationleaguetable.co.uk/stations/sawtry-services.html): A1(M) J15, ranked =92 of 100
+- [Blyth services](https://servicestationleaguetable.co.uk/stations/blyth-services.html): A1(M) J34, ranked =92 of 100
+- [Bothwell services](https://servicestationleaguetable.co.uk/stations/bothwell-services.html): M74 J4/5 SB, ranked =98 of 100
+- [Hamilton services](https://servicestationleaguetable.co.uk/stations/hamilton-services.html): M74 J5/6 NB, ranked =98 of 100
+- [Harthill (Heart of Scotland) services](https://servicestationleaguetable.co.uk/stations/harthill-heart-of-scotland-services.html): M8 J4/5, ranked 100 of 100
