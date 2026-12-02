@@ -4,6 +4,7 @@
 
 ## Key pages
 - [Full league table](https://servicestationleaguetable.co.uk/league-table.html): all 100 services ranked, best by motorway, and the scoring method
+- [Best services by journey](https://servicestationleaguetable.co.uk/journeys.html): London to Manchester, Glasgow, Leeds and more
 - [How the scores work](https://servicestationleaguetable.co.uk/league-table.html#methodology)
 - [iPhone app on the App Store](https://apps.apple.com/gb/app/service-station-league-table/id6803487136)
 - [Home](https://servicestationleaguetable.co.uk/)
@@ -52,6 +53,28 @@
 - A1(M): South Mimms (J23) — https://servicestationleaguetable.co.uk/stations/south-mimms-services.html
 - A66: Scotch Corner (J53) — https://servicestationleaguetable.co.uk/stations/scotch-corner-services.html
 - A74(M): Annandale Water (J16) — https://servicestationleaguetable.co.uk/stations/annandale-water-services.html
+
+## Best services by journey
+- [London to Manchester](https://servicestationleaguetable.co.uk/routes/london-to-manchester.html) via M1 and M6: best stop Newport Pagnell, halfway Corley
+- [London to Birmingham](https://servicestationleaguetable.co.uk/routes/london-to-birmingham.html) via M40: best stop Beaconsfield, halfway Oxford
+- [London to Leeds](https://servicestationleaguetable.co.uk/routes/london-to-leeds.html) via M1: best stop Leeds Skelton Lake, halfway Leicester Forest East
+- [London to Liverpool](https://servicestationleaguetable.co.uk/routes/london-to-liverpool.html) via M1, M6 and M62: best stop Newport Pagnell, halfway Corley
+- [London to Newcastle](https://servicestationleaguetable.co.uk/routes/london-to-newcastle.html) via A1(M) and A1: best stop South Mimms, halfway Grantham North
+- [London to Glasgow](https://servicestationleaguetable.co.uk/routes/london-to-glasgow.html) via M1, M6, A74(M) and M74: best stop Tebay, halfway Charnock Richard
+- [London to Bristol](https://servicestationleaguetable.co.uk/routes/london-to-bristol.html) via M4: best stop Membury, halfway Membury
+- [London to Cardiff](https://servicestationleaguetable.co.uk/routes/london-to-cardiff.html) via M4: best stop Membury, halfway Membury
+- [London to Swansea](https://servicestationleaguetable.co.uk/routes/london-to-swansea.html) via M4: best stop Membury, halfway Membury
+- [London to Exeter](https://servicestationleaguetable.co.uk/routes/london-to-exeter.html) via M4 and M5: best stop Membury, halfway Membury
+- [London to Bournemouth](https://servicestationleaguetable.co.uk/routes/london-to-bournemouth.html) via M3 and M27: best stop Fleet, halfway Fleet
+- [London to Dover](https://servicestationleaguetable.co.uk/routes/london-to-dover.html) via M20: best stop Maidstone, halfway Maidstone
+- [London to Brighton](https://servicestationleaguetable.co.uk/routes/london-to-brighton.html) via M23: best stop Pease Pottage, halfway Pease Pottage
+- [London to Cambridge](https://servicestationleaguetable.co.uk/routes/london-to-cambridge.html) via M11: best stop Birchanger Green, halfway Birchanger Green
+- [Birmingham to Manchester](https://servicestationleaguetable.co.uk/routes/birmingham-to-manchester.html) via M6: best stop Keele, halfway Keele
+- [Birmingham to Exeter](https://servicestationleaguetable.co.uk/routes/birmingham-to-exeter.html) via M5: best stop Gloucester, halfway Gordano
+- [Manchester to Leeds](https://servicestationleaguetable.co.uk/routes/manchester-to-leeds.html) via M62: best stop Hartshead Moor
+- [Manchester to Glasgow](https://servicestationleaguetable.co.uk/routes/manchester-to-glasgow.html) via M61, M6 and M74: best stop Tebay, halfway Tebay
+- [Leeds to Newcastle](https://servicestationleaguetable.co.uk/routes/leeds-to-newcastle.html) via A1(M): best stop Wetherby, halfway Scotch Corner
+- [Edinburgh to Glasgow](https://servicestationleaguetable.co.uk/routes/edinburgh-to-glasgow.html) via M8: best stop Harthill (Heart of Scotland), halfway Harthill (Heart of Scotland)
 
 ## Station pages
 - [Leeds Skelton Lake services](https://servicestationleaguetable.co.uk/stations/leeds-skelton-lake-services.html): M1 J45, ranked 1 of 100
