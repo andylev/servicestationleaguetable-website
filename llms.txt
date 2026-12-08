@@ -1,9 +1,11 @@
 # Service Station League Table
 
-> Independent UK ranking of all 100 motorway service stations in England, Scotland and Wales, scored on food and facilities, operator and location. Also an iPhone app (Android coming soon) with drive times, EV charging details, maps, widgets and CarPlay. Last updated 2 December 2026.
+> Independent UK ranking of all 100 motorway service stations in England, Scotland and Wales, scored on food and facilities, operator and location. Also an iPhone app (Android coming soon) with drive times, EV charging details, maps, widgets and CarPlay. Last updated 8 December 2026.
 
 ## Key pages
 - [Full league table](https://servicestationleaguetable.co.uk/league-table.html): all 100 services ranked, best by motorway, and the scoring method
+- [Is there an app to find the best motorway services?](https://servicestationleaguetable.co.uk/app.html): yes; the Service Station League Table iPhone app (free; Android coming soon)
+- [Best services by motorway](https://servicestationleaguetable.co.uk/motorways.html): one page per motorway, every services ranked
 - [Best services by journey](https://servicestationleaguetable.co.uk/journeys.html): London to Manchester, Glasgow, Leeds and more
 - [How the scores work](https://servicestationleaguetable.co.uk/league-table.html#methodology)
 - [iPhone app on the App Store](https://apps.apple.com/gb/app/service-station-league-table/id6803487136)
@@ -22,6 +24,40 @@
 - =9. Woodall (M1 J30/31): 97 points
 
 ## Best services on each motorway
+Full guides:
+- [Best services on the M1](https://servicestationleaguetable.co.uk/motorways/m1.html): 13 ranked; best is Leeds Skelton Lake (J45, 132 points)
+- [Best services on the M2](https://servicestationleaguetable.co.uk/motorways/m2.html): the only services; it is Medway (J4/5, 59 points)
+- [Best services on the M3](https://servicestationleaguetable.co.uk/motorways/m3.html): 2 ranked; best is Fleet (J4A/5, 115 points)
+- [Best services on the M4](https://servicestationleaguetable.co.uk/motorways/m4.html): 11 ranked; best is Membury (J14/15, 97 points)
+- [Best services on the M5](https://servicestationleaguetable.co.uk/motorways/m5.html): 11 ranked; best is Gloucester (J11A/12, 95 points)
+- [Best services on the M6](https://servicestationleaguetable.co.uk/motorways/m6.html): 15 ranked; best is Tebay (J38/39, 105 points)
+- [Best services on the M6 Toll](https://servicestationleaguetable.co.uk/motorways/m6-toll.html): the only services; it is Norton Canes (T6/T7, 59 points)
+- [Best services on the M8](https://servicestationleaguetable.co.uk/motorways/m8.html): the only services; it is Harthill (Heart of Scotland) (J4/5, 47 points)
+- [Best services on the M9](https://servicestationleaguetable.co.uk/motorways/m9.html): the only services; it is Stirling (J9, 80 points)
+- [Best services on the M11](https://servicestationleaguetable.co.uk/motorways/m11.html): the only services; it is Birchanger Green (J8, 87 points)
+- [Best services on the M18](https://servicestationleaguetable.co.uk/motorways/m18.html): the only services; it is Doncaster North (J5, 62 points)
+- [Best services on the M20](https://servicestationleaguetable.co.uk/motorways/m20.html): 2 ranked; best is Maidstone (J8, 56 points)
+- [Best services on the M23](https://servicestationleaguetable.co.uk/motorways/m23.html): the only services; it is Pease Pottage (J11, 62 points)
+- [Best services on the M25](https://servicestationleaguetable.co.uk/motorways/m25.html): 4 ranked; best is Cobham (J9/10, 122 points)
+- [Best services on the M27](https://servicestationleaguetable.co.uk/motorways/m27.html): the only services; it is Rownhams (J3/4, 56 points)
+- [Best services on the M40](https://servicestationleaguetable.co.uk/motorways/m40.html): 4 ranked; best is Beaconsfield (J2, 124 points)
+- [Best services on the M42](https://servicestationleaguetable.co.uk/motorways/m42.html): 2 ranked; best is Hopwood Park (J2, 92 points)
+- [Best services on the M48](https://servicestationleaguetable.co.uk/motorways/m48.html): the only services; it is Severn View (J1, 54 points)
+- [Best services on the M54](https://servicestationleaguetable.co.uk/motorways/m54.html): the only services; it is Telford (J4, 82 points)
+- [Best services on the M56](https://servicestationleaguetable.co.uk/motorways/m56.html): the only services; it is Chester (J14, 56 points)
+- [Best services on the M61](https://servicestationleaguetable.co.uk/motorways/m61.html): the only services; it is Rivington (J6/8, 65 points)
+- [Best services on the M62](https://servicestationleaguetable.co.uk/motorways/m62.html): 4 ranked; best is Hartshead Moor (J25/26, 87 points)
+- [Best services on the M65](https://servicestationleaguetable.co.uk/motorways/m65.html): the only services; it is Blackburn with Darwen (J4, 68 points)
+- [Best services on the M74](https://servicestationleaguetable.co.uk/motorways/m74.html): 4 ranked; best is Cairn Lodge (J11/12, 85 points)
+- [Best services on the M80](https://servicestationleaguetable.co.uk/motorways/m80.html): the only services; it is Old Inns (J6, 54 points)
+- [Best services on the M90](https://servicestationleaguetable.co.uk/motorways/m90.html): the only services; it is Kinross (J6, 62 points)
+- [Best services on the M180](https://servicestationleaguetable.co.uk/motorways/m180.html): the only services; it is Doncaster North (J5, 62 points)
+- [Best services on the A1](https://servicestationleaguetable.co.uk/motorways/a1.html): 2 ranked; best is Scotch Corner (J53, 59 points)
+- [Best services on the A1(M)](https://servicestationleaguetable.co.uk/motorways/a1-m.html): 10 ranked; best is South Mimms (J23, 118 points)
+- [Best services on the A66](https://servicestationleaguetable.co.uk/motorways/a66.html): the only services; it is Scotch Corner (J53, 59 points)
+- [Best services on the A74(M)](https://servicestationleaguetable.co.uk/motorways/a74-m.html): 3 ranked; best is Annandale Water (J16, 74 points)
+
+Top pick per motorway:
 - M1: Leeds Skelton Lake (J45) — https://servicestationleaguetable.co.uk/stations/leeds-skelton-lake-services.html
 - M2: Medway (J4/5) — https://servicestationleaguetable.co.uk/stations/medway-services.html
 - M3: Fleet (J4A/5) — https://servicestationleaguetable.co.uk/stations/fleet-services.html
