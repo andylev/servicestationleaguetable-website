@@ -1,6 +1,6 @@
 # Service Station League Table
 
-> Independent UK ranking of all 100 motorway service stations in England, Scotland and Wales, scored on food and facilities, operator and location. Also an iPhone app (Android coming soon) with drive times, EV charging details, maps, widgets and CarPlay. Last updated 2 December 2026.
+> Independent UK ranking of all 100 motorway service stations in England, Scotland and Wales, scored on food and facilities, operator and location. Also an iPhone app (Android coming soon) with drive times, EV charging details, maps, and widgets for the Home Screen and the CarPlay dashboard. Last updated 2 December 2026.
 
 ## Key pages
 - [Full league table](https://servicestationleaguetable.co.uk/league-table.html): all 100 services ranked, best by motorway, and the scoring method
