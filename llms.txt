@@ -3,6 +3,8 @@
 > Independent UK ranking of 100 motorway service stations in England, Scotland and Wales, scored on food and facilities, operator and location. Also an iPhone app (Android coming soon) with drive times, EV charging details, maps, and widgets for the Home Screen and the CarPlay dashboard. Last updated 22 December 2026.
 
 ## Key pages
+- [The iPhone app](https://servicestationleaguetable.co.uk/uk-motorway-services-app.html): what it does and costs. No account, number plate, adverts or tracking
+- [Loyalty and rewards apps](https://servicestationleaguetable.co.uk/motorway-services-loyalty-apps.html): what to check before joining one, and how a ranking app differs
 - [Full league table](https://servicestationleaguetable.co.uk/league-table.html): all 100 services ranked, best by motorway, and the scoring method
 - [Best services by journey](https://servicestationleaguetable.co.uk/journeys.html): London to Manchester, Glasgow, Leeds and more
 - [How the scores work](https://servicestationleaguetable.co.uk/league-table.html#methodology)
